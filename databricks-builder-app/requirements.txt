@@ -225,7 +225,7 @@ mcp==1.26.0
     #   fastmcp
 mdurl==0.1.2
     # via markdown-it-py
-mlflow==3.10.1
+mlflow==3.11.0rc1
     # via databricks-builder-app (pyproject.toml)
 mlflow-skinny==3.10.1
     # via mlflow
