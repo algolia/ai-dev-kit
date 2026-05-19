@@ -437,7 +437,7 @@ sqlalchemy==2.1.0b1
     #   databricks-builder-app (pyproject.toml)
     #   alembic
     #   mlflow
-sqlfluff==4.0.4
+sqlfluff==4.2.0
     # via databricks-builder-app (pyproject.toml)
 sqlglot==30.0.3
     # via databricks-builder-app (pyproject.toml)
