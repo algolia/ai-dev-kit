@@ -348,7 +348,7 @@ pygments==2.19.2
     #   diff-cover
     #   pytest
     #   rich
-pyjwt==2.12.1
+pyjwt==2.13.0
     # via mcp
 pyparsing==3.3.2
     # via matplotlib
