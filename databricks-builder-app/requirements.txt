@@ -368,7 +368,7 @@ python-dotenv==1.2.2
     #   mlflow-skinny
     #   pydantic-settings
     #   uvicorn
-python-multipart==0.0.22
+python-multipart==0.0.31
     # via
     #   fastapi
     #   mcp
