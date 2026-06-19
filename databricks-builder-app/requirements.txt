@@ -70,7 +70,7 @@ colorama==0.4.6
     # via sqlfluff
 contourpy==1.3.3
     # via matplotlib
-cryptography==46.0.5
+cryptography==48.0.1
     # via
     #   authlib
     #   google-auth
